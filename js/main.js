@@ -161,14 +161,12 @@ const PROJECTS = [
       ['Pediatric Dentist Bronx NY', 'pediatric-dentist-bronx-ny']
     ]
   }
-  /* HIDDEN FOR NOW: Golden Boy Branding is still in staging. To show it again, move this block
-     into the list above (without the comment marks), in a row with similar cards.
   ,{
     slug: 'golden-boy-branding',
     title: 'Golden Boy Branding',
     category: 'Business website',
     build: 'Figma to WordPress (Elementor)',
-    url: 'https://staging-3067-huntore4ab5f5721-sfnrt.wpcomstaging.com/services/promotional-products/',
+    url: 'https://goldenboybranding.com/services/promotional-products/',
     pages: [
       ['Promotional Products', 'promotional-products'],
       ['Embroidery', 'embroidery'],
@@ -178,7 +176,6 @@ const PROJECTS = [
       ['Locations Single Pages Sample', 'location-single-pages-sample']
     ]
   }
-  */
 ];
 
 // Pages shown in the slanted grid: [project name, page name], taken from the slugs above.
