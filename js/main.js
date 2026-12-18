@@ -142,6 +142,27 @@ const PROJECTS = [
     ]
   },
     {
+    slug: 'futurethink',
+    title: 'Futurethink',
+    category: 'Business website',
+    build: '',
+    url: 'https://futurethink.com/navigate-change/',
+    pages: [
+      ['Navigate Change', 'navigate-change']
+    ]
+  },
+  {
+    slug: 'josh-and-harrison',
+    title: 'Josh and Harrison',
+    category: 'Business website',
+    build: '',
+    url: '',
+    pages: [
+      ['Industries We Serve', 'industries-we-serve'],
+      ['Contact', 'contact']
+    ]
+  },
+    {
     slug: 'page-speed-optimized',
     title: 'Page Speed Optimized',
     category: 'Business website',
