@@ -31,7 +31,6 @@ const PROJECTS = [
       ['Homes For Sale', 'homes-for-sale']
     ]
   },
-  
   {
     slug: 'longview-commercial',
     title: 'Longview Commercial',
@@ -108,7 +107,7 @@ const PROJECTS = [
       ['Immigration Lawyers in Surrey', 'immigration-lawyers-in-surrey']
     ]
   },
-  ,{
+  {
     slug: 'golden-boy-branding',
     title: 'Golden Boy Branding',
     category: 'Business website',
@@ -196,7 +195,7 @@ const PROJECTS = [
       ['Blog Page', 'blog-page'],
       ['Single Blog Page (Template)', 'single-blog-page-template']
     ]
-  },
+  }
 ];
 
 // Pages shown in the slanted grid: [project name, page name], taken from the slugs above.
