@@ -184,7 +184,7 @@ const TILTED = [
   ['ashford-homes-ohio', 'homepage'],
   ['jk-custom-homes', 'homepage'],
   ['qfilmz', 'blog-page'],
-  ['baker-it', 'homepage'],
+  ['golden-boy-branding', 'promotional-products'],
   ['staying-dangerous', 'skill-soft'],
   ['avenir', 'our-project']
   // Not shown for now:
