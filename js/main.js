@@ -108,15 +108,19 @@ const PROJECTS = [
       ['Immigration Lawyers in Surrey', 'immigration-lawyers-in-surrey']
     ]
   },
-  {
-    slug: 'qfilmz',
-    title: 'QFilmz',
-    category: 'Video production',
+  ,{
+    slug: 'golden-boy-branding',
+    title: 'Golden Boy Branding',
+    category: 'Business website',
     build: 'Figma to WordPress (Elementor)',
-    url: 'https://qfilmz.com/blog/',
+    url: 'https://goldenboybranding.com/services/promotional-products/',
     pages: [
-      ['Blog Page', 'blog-page'],
-      ['Single Blog Page (Template)', 'single-blog-page-template']
+      ['Promotional Products', 'promotional-products'],
+      ['Embroidery', 'embroidery'],
+      ['Our Process', 'our-process'],
+      ['Trade Show Materials', 'trade-show-materials'],
+      ['Location Landing Page', 'location-landing-page'],
+      ['Locations Single Pages Sample', 'location-single-pages-sample']
     ]
   },
   // ---- Row 3: short cards (one page each) ----
@@ -181,22 +185,18 @@ const PROJECTS = [
     pages: [
       ['Pediatric Dentist Bronx NY', 'pediatric-dentist-bronx-ny']
     ]
-  }
-  ,{
-    slug: 'golden-boy-branding',
-    title: 'Golden Boy Branding',
-    category: 'Business website',
+  },
+  {
+    slug: 'qfilmz',
+    title: 'QFilmz',
+    category: 'Video production',
     build: 'Figma to WordPress (Elementor)',
-    url: 'https://goldenboybranding.com/services/promotional-products/',
+    url: 'https://qfilmz.com/blog/',
     pages: [
-      ['Promotional Products', 'promotional-products'],
-      ['Embroidery', 'embroidery'],
-      ['Our Process', 'our-process'],
-      ['Trade Show Materials', 'trade-show-materials'],
-      ['Location Landing Page', 'location-landing-page'],
-      ['Locations Single Pages Sample', 'location-single-pages-sample']
+      ['Blog Page', 'blog-page'],
+      ['Single Blog Page (Template)', 'single-blog-page-template']
     ]
-  }
+  },
 ];
 
 // Pages shown in the slanted grid: [project name, page name], taken from the slugs above.
